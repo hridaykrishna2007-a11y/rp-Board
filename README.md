@@ -24,7 +24,12 @@ This is a 2 layer PCB.
 ![alt text](Images/Schematics.png)  
 
 ## ***PCB Design***
-![alt text](Images/F.Cu.png)  
+***Front routing:***
+
+![alt text](Images/F.Cu.png)
+
+***Back routing:***  
+
 ![alt text](Images/B.Cu.png)
 
 ## Why it was made?
@@ -37,3 +42,8 @@ Easy Peasy.
 - Check the solder connections to prevent the board or the rp2040 microcontroller from going POOF.
 - upload your code (or the sample one in this same repo) using usb cable and arduino ide.
 - ITS READYYYYYYYYYYYYYYYYYYYYYY!
+
+## CREDITS:
+- Kicad
+- Devboard tutorials on hack club
+- datasheets of the respective components.
