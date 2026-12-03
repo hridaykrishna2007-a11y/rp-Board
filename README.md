@@ -43,6 +43,16 @@ Easy Peasy.
 - upload your code (or the sample one in this same repo) using usb cable and arduino ide.
 - ITS READYYYYYYYYYYYYYYYYYYYYYY!
 
+## HOW TO UPLOAD CODE:
+- Open arduino ide
+- paste the below json url in the additional boards manager URLs field.
+- https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+- install the pico board package and select the board (Raspberry Pi RP2040 boards)
+- Connect the board to power using a usb type c cable.
+- go to bootsel mode by pluggging in the cable while pressing the bootsel button
+- upload the sample code provided to the board.
+
+
 ## CREDITS:
 - Kicad
 - Devboard tutorials on hack club
