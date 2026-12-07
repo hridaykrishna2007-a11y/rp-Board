@@ -11098,6 +11098,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 152.4 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6887b805-5d3c-4482-8425-7a0a0cd5b935")
+		(property "Reference" "#PWR05"
+			(at 152.4 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 152.4 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 152.4 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "007bb778-0d68-403f-a790-5f8f0b620435")
+		)
+		(instances
+			(project "rp2040 led"
+				(path "/b08c9934-849e-47a9-9f0f-c08822d9bc57"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 184.15 160.02 0)
 		(unit 1)
@@ -11170,84 +11248,6 @@
 			(project "rp2040 led"
 				(path "/b08c9934-849e-47a9-9f0f-c08822d9bc57"
 					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 152.4 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6ff64f8a-fb9e-4032-b453-3c1f88be4388")
-		(property "Reference" "#PWR05"
-			(at 152.4 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 152.4 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 152.4 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c7f761e0-1761-4535-93c8-313ae4c1560a")
-		)
-		(instances
-			(project "rp2040 led"
-				(path "/b08c9934-849e-47a9-9f0f-c08822d9bc57"
-					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -12144,16 +12144,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "0144a458-9397-4756-a34c-10a638381a17")
+			(uuid "0144a458-9397-4756-a34c-10a638381a18")
 		)
 		(pin "2"
-			(uuid "b96d2325-e7c2-4d3e-97b3-b8404287468e")
+			(uuid "b96d2325-e7c2-4d3e-97b3-b8404287468f")
 		)
 		(pin "1"
-			(uuid "3fb38bc8-85fa-483a-82e9-0160a3beb278")
+			(uuid "3fb38bc8-85fa-483a-82e9-0160a3beb279")
 		)
 		(pin "3"
-			(uuid "b331b61a-b674-4405-9c1a-d81b02f0a68a")
+			(uuid "b331b61a-b674-4405-9c1a-d81b02f0a68b")
 		)
 		(instances
 			(project "rp2040 led"
@@ -13346,16 +13346,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "0144a458-9397-4756-a34c-10a638381a17")
+			(uuid "0144a458-9397-4756-a34c-10a638381a19")
 		)
 		(pin "2"
-			(uuid "b96d2325-e7c2-4d3e-97b3-b8404287468e")
+			(uuid "b96d2325-e7c2-4d3e-97b3-b84042874690")
 		)
 		(pin "1"
-			(uuid "3fb38bc8-85fa-483a-82e9-0160a3beb278")
+			(uuid "3fb38bc8-85fa-483a-82e9-0160a3beb27a")
 		)
 		(pin "3"
-			(uuid "b331b61a-b674-4405-9c1a-d81b02f0a68a")
+			(uuid "b331b61a-b674-4405-9c1a-d81b02f0a68c")
 		)
 		(instances
 			(project "rp2040 led"
@@ -14042,16 +14042,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "0144a458-9397-4756-a34c-10a638381a17")
+			(uuid "0144a458-9397-4756-a34c-10a638381a1a")
 		)
 		(pin "2"
-			(uuid "b96d2325-e7c2-4d3e-97b3-b8404287468e")
+			(uuid "b96d2325-e7c2-4d3e-97b3-b84042874691")
 		)
 		(pin "1"
-			(uuid "3fb38bc8-85fa-483a-82e9-0160a3beb278")
+			(uuid "3fb38bc8-85fa-483a-82e9-0160a3beb27b")
 		)
 		(pin "3"
-			(uuid "b331b61a-b674-4405-9c1a-d81b02f0a68a")
+			(uuid "b331b61a-b674-4405-9c1a-d81b02f0a68d")
 		)
 		(instances
 			(project "rp2040 led"

@@ -526,7 +526,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "E:/Academic [14042026]/PCB Gerbers/",
+      "plot": "E:/Academic [01122026]/PCB Gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -661,7 +661,7 @@
         "uuid": "b08c9934-849e-47a9-9f0f-c08822d9bc57"
       }
     ],
-    "used_designators": "D1-5",
+    "used_designators": "#PWR5,D1-5",
     "variants": []
   },
   "sheets": [
